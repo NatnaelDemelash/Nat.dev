@@ -19,7 +19,7 @@ export default function Automations() {
               Automations that think, <span className="text-muted">check and recover.</span>
             </>
           }
-          description="Moving data from one app to another is the easy part. I design for what happens next: AI decisions, human approval, and the day something breaks. Here is what I can build for you."
+          description="Moving data from one app to another is the easy part. I design for what happens next: AI decisions, human approval, and the day something breaks. Here are four examples of how I approach it."
         />
 
         <div className="grid gap-5 md:grid-cols-2">

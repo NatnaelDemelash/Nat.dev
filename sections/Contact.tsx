@@ -51,12 +51,12 @@ export default function Contact() {
                   Contact
                 </p>
                 <h2 className="font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[1] font-semibold tracking-[-0.03em]">
-                  Have a project in mind?{" "}
-                  <span className="text-accent-ink">Let&apos;s build it.</span>
+                  Like what you see?{" "}
+                  <span className="text-accent-ink">Say hello.</span>
                 </h2>
                 <p className="mt-6 max-w-lg text-lg text-muted">
-                  A sleek frontend, an automation that kills busywork, or a custom internal tool — tell me what
-                  you need and I&apos;ll get back to you.
+                  I enjoy talking about web apps, automation and useful ways to work with AI. Send me a note and
+                  I&apos;ll get back to you.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-3">
@@ -103,8 +103,8 @@ export default function Contact() {
                     <span className="relative size-2 rounded-full bg-emerald-400" />
                   </span>
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-widest text-subtle">Status</dt>
-                    <dd className="font-medium">Open to freelance &amp; remote</dd>
+                    <dt className="font-mono text-[10px] uppercase tracking-widest text-subtle">Happy to talk about</dt>
+                    <dd className="font-medium">Web apps, automation, AI</dd>
                   </div>
                 </div>
                 <div className="mt-2 grid grid-cols-2 gap-3">

@@ -26,7 +26,7 @@ const geistMono = Geist_Mono({
 
 const title = "Natnael Demelash — Software & Automation Engineer";
 const description =
-  "I build web apps and n8n automations that remove repetitive work. Based in Addis Ababa, open to remote.";
+  "I build web apps and n8n automations that remove repetitive work. Based in Addis Ababa, Ethiopia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.CF_PAGES ? "https://natnael.pages.dev" : "https://nati-dev.vercel.app"),
