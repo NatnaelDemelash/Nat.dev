@@ -24,10 +24,16 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const title = "Natnael Demelash — Software & Automation Engineer";
+const description =
+  "I build web apps and n8n automations that remove repetitive work. Based in Addis Ababa, open to remote.";
+
 export const metadata: Metadata = {
-  title: "Natnael Demelash — Software & Automation Engineer",
-  description:
-    "I build web apps and n8n automations that remove repetitive work. Based in Addis Ababa, open to remote.",
+  metadataBase: new URL("https://nati-dev.vercel.app"),
+  title,
+  description,
+  openGraph: { title, description, url: "/", siteName: "Natnael Demelash", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
