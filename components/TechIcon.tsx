@@ -70,6 +70,8 @@ const ICONS: Record<string, IconType | LucideIcon> = {
   Approve: UserCheck,
   Reply: Send,
   PDF: FileText,
+  Form: FileText,
+  Webhooks: Webhook,
   "AI reader": ScanText,
   Check: ListChecks,
   Save: Database,

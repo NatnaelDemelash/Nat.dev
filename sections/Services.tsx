@@ -1,4 +1,4 @@
-import { Bot, Check, MousePointer2, Webhook } from "lucide-react";
+import { Check, MousePointer2, Webhook } from "lucide-react";
 import Container from "@/components/Container";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
@@ -14,7 +14,7 @@ const BUILD_ITEMS = [
 
 const AUTOMATE_ITEMS = [
   "Slack, Jira, Gmail & Drive integrations",
-  "AI agents that sort, summarize & draft",
+  "Forms, approvals & reminders",
   "Scheduled reports & smart alerts",
   "Webhooks & custom API connections",
 ];
@@ -143,8 +143,7 @@ function AutomatePreview() {
         <Node x={80} y={150} label="Webhook" sub="new lead" shape="trigger">
           <Webhook className="size-5" />
         </Node>
-        <Node x={250} y={150} label="AI Agent" sub="classify & draft" shape="agent">
-          <Bot className="size-5 text-accent-ink" />
+        <Node x={250} y={150} label="Rules" sub="sort & route" shape="agent">
           <TechIcon name="n8n" className="size-5" />
         </Node>
         <Node x={420} y={78} label="Slack" sub="notify team">

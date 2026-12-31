@@ -60,18 +60,18 @@ export const PROJECTS = [
 
 export const AUTOMATIONS = [
   {
-    title: "An inbox that answers itself",
+    title: "An inbox that sorts itself",
     description:
-      "An AI agent reads each message, looks up the customer, and drafts a reply using your own documents. Your team approves it with one click.",
-    steps: ["Inbox", "AI agent", "Approve", "Reply"],
-    safeguard: "If the AI isn't sure, a person gets the message with the full context.",
+      "New messages are sorted by topic, matched to the right customer, and sent to the right person with a reply template ready to approve.",
+    steps: ["Inbox", "n8n", "Approve", "Reply"],
+    safeguard: "Anything that doesn't fit a rule goes to a person, never to a dead end.",
   },
   {
-    title: "Documents in, clean data out",
+    title: "Forms in, clean data out",
     description:
-      "Invoices, forms and PDFs are read, checked against your records, and saved where they belong. Nobody retypes a thing.",
-    steps: ["PDF", "AI reader", "Check", "Save"],
-    safeguard: "Totals that don't match are held for review, never saved silently.",
+      "Form entries are checked against your records, tidied up, and saved where they belong. Nobody retypes a thing.",
+    steps: ["Form", "n8n", "Check", "Save"],
+    safeguard: "Entries that don't match are held for review, never saved silently.",
   },
   {
     title: "Every tool telling the same story",
@@ -98,7 +98,7 @@ export const SKILL_GROUPS = [
   {
     title: "Automation & Workflow",
     caption: "Glue the tools your team already uses.",
-    items: ["n8n", "Zapier", "API integrations", "Slack API", "Jira Automation", "AI agents"],
+    items: ["n8n", "Zapier", "API integrations", "Slack API", "Jira Automation", "Webhooks"],
   },
   {
     title: "Backend",

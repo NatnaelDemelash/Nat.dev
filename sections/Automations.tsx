@@ -16,10 +16,10 @@ export default function Automations() {
           eyebrow="Automations"
           title={
             <>
-              Automations that think, <span className="text-muted">check and recover.</span>
+              Automations that check, <span className="text-muted">ask and recover.</span>
             </>
           }
-          description="Moving data from one app to another is the easy part. I design for what happens next: AI decisions, human approval, and the day something breaks. Here are four examples of how I approach it."
+          description="Moving data from one app to another is the easy part. I design for what happens next: clear checks, human approval, and the day something breaks. Here are four examples of how I approach it."
         />
 
         <div className="grid gap-5 md:grid-cols-2">

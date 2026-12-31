@@ -1,14 +1,13 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight, Gauge, Sparkles, Workflow } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Bug, Clock3, FileText } from "lucide-react";
 import Container from "@/components/Container";
 import WorkflowGraph from "@/components/WorkflowGraph";
 import TechIcon from "@/components/TechIcon";
 import { PROFILE } from "@/lib/data";
 
-const HIGHLIGHTS = [
-  { icon: Sparkles, label: "What I deliver", value: "UI that feels premium" },
-  { icon: Workflow, label: "Automation", value: "n8n + Slack + Jira" },
-  { icon: Gauge, label: "Speed", value: "Weeks, not months" },
+const MADE = [
+  { icon: Clock3, name: "CronEase", href: "https://cron-ease-beta.vercel.app/" },
+  { icon: Bug, name: "ExplainThisBug", href: "https://explain-this-bug.vercel.app/" },
 ];
 
 function Line({ children, delay }: { children: React.ReactNode; delay: number }) {
@@ -79,32 +78,32 @@ export default function Hero() {
               <ArrowDown className="size-4 transition-transform group-hover:translate-y-0.5" />
             </a>
             <a
-              href="#contact"
+              href="/Natnael-Demelash-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/60 px-6 py-3.5 font-medium backdrop-blur transition-colors hover:bg-surface-2"
             >
-              Let&apos;s talk
-              <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              <FileText className="size-4" />
+              View Resume
             </a>
           </div>
 
-          <dl className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3"
-          >
-            {HIGHLIGHTS.map(({ icon: Icon, label, value }, i) => (
-              <div
-                key={label}
-                style={{ animationDelay: `${0.6 + i * 0.08}s` }}
-                className="anim-fade-up flex items-center gap-3 bg-surface/80 p-4 backdrop-blur"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-ink">
-                  <Icon className="size-4" />
-                </span>
-                <div>
-                  <dt className="font-mono text-[10px] uppercase tracking-widest text-subtle">{label}</dt>
-                  <dd className="text-sm font-medium">{value}</dd>
-                </div>
-              </div>
-            ))}
-          </dl>
+          <div style={{ animationDelay: "0.65s" }} className="anim-fade-up mt-12 border-t border-line pt-6">
+            <p className="text-muted">I like making things. A few you can open right now:</p>
+            <ul className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">
+              {MADE.map(({ icon: Icon, name, href }) => (
+                <li key={name}>
+                  <a href={href} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2.5 text-lg font-medium">
+                    <span className="grid size-9 place-items-center rounded-xl border border-line-strong bg-surface transition-colors group-hover:bg-surface-2">
+                      <Icon className="size-4" />
+                    </span>
+                    <span className="underline decoration-line-strong underline-offset-4 transition-colors group-hover:decoration-fg">{name}</span>
+                    <ArrowUpRight className="size-4 text-muted" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         {/* Portrait */}

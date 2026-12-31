@@ -55,7 +55,7 @@ export default function Contact() {
                   <span className="text-accent-ink">Say hello.</span>
                 </h2>
                 <p className="mt-6 max-w-lg text-lg text-muted">
-                  I enjoy talking about web apps, automation and useful ways to work with AI. Send me a note and
+                  I enjoy talking about web apps, automation and side projects. Send me a note and
                   I&apos;ll get back to you.
                 </p>
 
@@ -104,7 +104,7 @@ export default function Contact() {
                   </span>
                   <div>
                     <dt className="font-mono text-[10px] uppercase tracking-widest text-subtle">Happy to talk about</dt>
-                    <dd className="font-medium">Web apps, automation, AI</dd>
+                    <dd className="font-medium">Web apps, automation, side projects</dd>
                   </div>
                 </div>
                 <div className="mt-2 grid grid-cols-2 gap-3">
