@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight, Bug, Clock3, FileText } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Bug, Clock3, FileUser } from "lucide-react";
 import Container from "@/components/Container";
 import WorkflowGraph from "@/components/WorkflowGraph";
 import TechIcon from "@/components/TechIcon";
@@ -83,13 +83,13 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/60 px-6 py-3.5 font-medium backdrop-blur transition-colors hover:bg-surface-2"
             >
-              <FileText className="size-4" />
+              <FileUser className="size-4" />
               View Resume
             </a>
           </div>
 
           <div style={{ animationDelay: "0.65s" }} className="anim-fade-up mt-12 border-t border-line pt-6">
-            <p className="text-muted">I like making things. A few you can open right now:</p>
+            <p className="text-muted">Try what I&apos;ve built:</p>
             <ul className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">
               {MADE.map(({ icon: Icon, name, href }) => (
                 <li key={name}>
