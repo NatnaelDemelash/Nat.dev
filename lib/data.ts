@@ -56,12 +56,6 @@ export const PROJECTS = [
     tech: "Next.js · TypeScript",
     href: "https://cron-ease-beta.vercel.app/",
   },
-  {
-    title: "Upwork Job Alert",
-    description: "Finds fresh listings, and AI sends only good matches to Telegram.",
-    tech: "n8n · Groq AI",
-    href: "https://github.com/NatnaelDemelash/upwork-job-alert-n8n",
-  },
 ];
 
 export const AUTOMATIONS = [
