@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight, Bug, Clock3, FileUser } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Bug, Clock3 } from "lucide-react";
 import Container from "@/components/Container";
 import WorkflowGraph from "@/components/WorkflowGraph";
 import TechIcon from "@/components/TechIcon";
@@ -83,7 +83,12 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/60 px-6 py-3.5 font-medium backdrop-blur transition-colors hover:bg-surface-2"
             >
-              <FileUser className="size-4" />
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="size-6 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:-rotate-6">
+                <path d="M5 11V4a2 2 0 0 1 2-2h7l5 5v4M14 2v5h5" />
+                <text x="12" y="21.5" textAnchor="middle" fontSize="9" fontWeight="800" fontFamily="Arial, sans-serif" fill="currentColor" stroke="none">
+                  PDF
+                </text>
+              </svg>
               View Resume
             </a>
           </div>
