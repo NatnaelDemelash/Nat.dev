@@ -1,4 +1,4 @@
-import { Clock3 } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 import Container from "@/components/Container";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
@@ -16,15 +16,15 @@ export default function Automations() {
           eyebrow="Automations"
           title={
             <>
-              Workflows that run <span className="text-muted">while your team doesn&apos;t have to.</span>
+              Automations that think, <span className="text-muted">check and recover.</span>
             </>
           }
-          description="I connect the tools you already use — Jira, Slack, Gmail, Drive, Trello — with n8n, so updates, triage and hand-offs happen on their own."
+          description="Moving data from one app to another is the easy part. I design for what happens next: AI decisions, human approval, and the day something breaks. Here is what I can build for you."
         />
 
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2">
           {AUTOMATIONS.map((a, i) => (
-            <Reveal key={a.title} delay={i * 0.08}>
+            <Reveal key={a.title} delay={(i % 2) * 0.08} className="h-full">
               <article className="group flex h-full flex-col rounded-[1.75rem] border border-line bg-surface p-2.5 transition-colors hover:border-line-strong">
                 <div className="relative overflow-hidden rounded-[1.25rem] bg-surface-2 px-5 py-8">
                   <div className="absolute -top-16 left-1/2 size-40 -translate-x-1/2 rounded-full bg-[var(--glow)] opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
@@ -34,9 +34,9 @@ export default function Automations() {
                   <span className="font-mono text-xs text-subtle">0{i + 1}</span>
                   <h3 className="mt-2 font-display text-xl font-semibold tracking-tight">{a.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{a.description}</p>
-                  <p className="mt-auto flex items-center gap-2 pt-5 text-xs text-muted">
-                    <Clock3 className="size-3.5 text-accent-ink" />
-                    Removes: <span className="text-fg">{a.saves}</span>
+                  <p className="mt-auto flex items-start gap-2 pt-5 text-sm leading-relaxed text-fg">
+                    <ShieldCheck className="mt-0.5 size-4 shrink-0 text-accent-ink" />
+                    {a.safeguard}
                   </p>
                 </div>
               </article>

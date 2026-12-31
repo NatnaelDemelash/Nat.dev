@@ -25,13 +25,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Natnael Demelash — Frontend & Automation Engineer",
+  title: "Natnael Demelash — Software & Automation Engineer",
   description:
-    "I build premium Next.js frontends and n8n automations that remove repetitive work. Based in Addis Ababa, open to remote.",
-  icons: {
-    icon: "/favicon.png",
-    shortcut: "/favicon.png",
-  },
+    "I build web apps and n8n automations that remove repetitive work. Based in Addis Ababa, open to remote.",
 };
 
 export default function RootLayout({

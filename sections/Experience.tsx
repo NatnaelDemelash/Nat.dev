@@ -26,7 +26,7 @@ export default function Experience() {
               Where I&apos;ve <span className="text-muted">been building.</span>
             </h2>
             <p className="mt-4 text-muted">
-              From running operations to owning the frontend — I know the processes I automate because
+              From running operations to leading engineering work, I know the processes I automate because
               I&apos;ve lived them.
             </p>
           </Reveal>

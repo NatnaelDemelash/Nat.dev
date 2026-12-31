@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: "Natnael Demelash",
-  role: "Frontend & Automation Engineer",
+  role: "Software & Automation Engineer",
   email: "natnael.dev101@gmail.com",
   location: "Addis Ababa, Ethiopia",
   timezone: "Africa/Addis_Ababa",
@@ -16,108 +16,82 @@ export const NAV_LINKS = [
   { label: "Experience", id: "experience" },
 ];
 
-export type ProjectCategory = "Frontend" | "Automation";
-
-export interface Project {
-  title: string;
-  tagline: string;
-  description: string;
-  category: ProjectCategory;
-  tech: string[];
-  image?: string;
-  live?: string;
-  github?: string;
-  badge?: string;
-  workflow?: string[];
-}
-
-export const PROJECTS: Project[] = [
+/** Interactive concepts: working demos on sample data, not finished products. */
+export const CONCEPTS = [
   {
-    title: "ExplainThisBug",
-    tagline: "Paste an error. Understand it instantly.",
+    id: "busywork",
+    title: "Busywork",
+    tagline: "Describe the task you hate. Watch it run itself.",
     description:
-      "Explains error messages at the level you choose — beginner to senior — and suggests a concrete fix, powered by Groq AI.",
-    category: "Frontend",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Groq AI"],
-    image: "/projects/explainthisbug.png",
-    live: "https://explain-this-bug.vercel.app/",
-    badge: "Featured",
+      "A boring weekly task, turned into a process that runs on its own. Press Break it to see what happens when a step fails.",
   },
   {
-    title: "MoodWatch",
-    tagline: "A film that matches your mood.",
+    id: "paper-trail",
+    title: "Paper Trail",
+    tagline: "Every number shows where it came from.",
     description:
-      "Pick how you feel and get an AI movie recommendation that fits your vibe, using Groq AI and the TMDB API.",
-    category: "Frontend",
-    tech: ["Next.js", "TypeScript", "Groq AI", "TMDB API"],
-    image: "/projects/moodwatch.png",
-    live: "https://nd-moodwatch.vercel.app/",
+      "An invoice checked against its order. Point at any value to see its source, and see why the wrong total is held for approval.",
+  },
+  {
+    id: "front-desk",
+    title: "Front Desk",
+    tagline: "Answers the call. Fills the calendar.",
+    description:
+      "How a voice assistant could handle a booking call: offer free times, book one and confirm. Press Play call to follow it.",
+  },
+] as const;
+
+export type ConceptId = (typeof CONCEPTS)[number]["id"];
+
+export const PROJECTS = [
+  {
+    title: "ExplainThisBug",
+    description: "Explains error messages at your level and suggests a fix.",
+    tech: "Next.js · Groq AI",
+    href: "https://explain-this-bug.vercel.app/",
   },
   {
     title: "CronEase",
-    tagline: "Cron expressions, made simple.",
-    description:
-      "Describe a schedule in plain English and get the cron expression back — or the reverse — with explanations and next run times.",
-    category: "Frontend",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
-    image: "/projects/cronease.png",
-    live: "https://cron-ease-beta.vercel.app/",
-    github: "https://github.com/NatnaelDemelash/CronEase",
+    description: "Turns plain English into cron schedules, and back.",
+    tech: "Next.js · TypeScript",
+    href: "https://cron-ease-beta.vercel.app/",
   },
   {
     title: "Upwork Job Alert",
-    tagline: "Only the jobs worth applying to.",
-    description:
-      "Pulls new Upwork listings, filters them with Groq AI (Llama 3.3) against my criteria and pings the matches straight to Telegram.",
-    category: "Automation",
-    tech: ["n8n", "Groq AI", "Llama 3.3", "Telegram API"],
-    badge: "Spotlight",
-    workflow: ["Schedule", "Upwork feed", "Groq AI filter", "Telegram"],
-  },
-];
-
-export const EARLIER_WORK = [
-  {
-    title: "Omni Food",
-    description: "AI-based healthy-diet subscription landing page.",
-    tech: ["React", "Tailwind", "Framer Motion"],
-    live: "https://omni-food-eta.vercel.app/",
-  },
-  {
-    title: "Puluk Travel",
-    description: "Full travel website for a local tourism company.",
-    tech: ["React", "TypeScript", "Tailwind"],
-    live: "https://puluk-travel.vercel.app/",
-  },
-  {
-    title: "Pizzeria",
-    description: "Ordering site for a local pizza shop.",
-    tech: ["React", "Redux", "Firebase"],
-    live: "https://pizzeria-alpha.vercel.app/",
+    description: "Finds fresh listings, and AI sends only good matches to Telegram.",
+    tech: "n8n · Groq AI",
+    href: "https://github.com/NatnaelDemelash/upwork-job-alert-n8n",
   },
 ];
 
 export const AUTOMATIONS = [
   {
-    title: "Project updates to Slack",
+    title: "An inbox that answers itself",
     description:
-      "Listens for new Jira tickets and posts a clean summary to the right Slack channel — no more manual status pings.",
-    steps: ["Jira", "n8n", "Slack"],
-    saves: "Daily stand-up noise",
+      "An AI agent reads each message, looks up the customer, and drafts a reply using your own documents. Your team approves it with one click.",
+    steps: ["Inbox", "AI agent", "Approve", "Reply"],
+    safeguard: "If the AI isn't sure, a person gets the message with the full context.",
   },
   {
-    title: "Support ticket triage",
+    title: "Documents in, clean data out",
     description:
-      "Reads incoming customer emails, detects key phrases and creates + assigns the right Trello card automatically.",
-    steps: ["Gmail", "n8n", "Trello"],
-    saves: "Manual ticket creation",
+      "Invoices, forms and PDFs are read, checked against your records, and saved where they belong. Nobody retypes a thing.",
+    steps: ["PDF", "AI reader", "Check", "Save"],
+    safeguard: "Totals that don't match are held for review, never saved silently.",
   },
   {
-    title: "Content publishing pipeline",
+    title: "Every tool telling the same story",
     description:
-      "Watches a Google Drive folder, formats new articles, notifies the social team in Slack and queues them for publishing.",
-    steps: ["Drive", "n8n", "Slack"],
-    saves: "Hand-offs between teams",
+      "Your CRM, spreadsheets, payments and chat stay in sync as things happen, even when the tools have no ready-made integration.",
+    steps: ["Webhook", "n8n", "API", "Sync"],
+    safeguard: "The same event arriving twice never creates a duplicate record.",
+  },
+  {
+    title: "Follow-ups that never slip",
+    description:
+      "New leads get a quick reply, a reminder if they go quiet, and a booking link when they're ready. It stops the moment they answer.",
+    steps: ["Lead", "Wait", "Follow up", "Book"],
+    safeguard: "Failed messages are retried, then flagged to your team with the reason.",
   },
 ];
 
@@ -147,13 +121,13 @@ export const SKILL_GROUPS = [
 export const EXPERIENCES = [
   {
     period: "Jan 2024 — Present",
-    role: "Frontend Engineer",
+    role: "Software Engineer",
     company: "GoodayOn",
     current: true,
     points: [
-      "Own the frontend architecture and design system behind an internal tools app used daily by the operations team.",
-      "Build AI-driven n8n and Zapier workflows that automate operations and cut repetitive work.",
-      "Ship custom Slack integrations for real-time alerts and collaboration across platforms.",
+      "Lead a small engineering team: plan the work, review code, and help teammates grow.",
+      "Design, build and maintain the n8n automations that daily operations run on, from first spec to production.",
+      "Build internal web apps and connect them to Slack, Jira and other APIs.",
     ],
     tech: ["React", "Next.js", "Vue", "Tailwind", "Firebase", "n8n", "Slack API"],
   },

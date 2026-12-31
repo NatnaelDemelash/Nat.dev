@@ -23,7 +23,10 @@ import {
   SiVuedotjs,
   SiZapier,
 } from "react-icons/si";
-import { Bot, Calendar, Code2, Cpu, Plug, Rss, Sparkles, Workflow } from "lucide-react";
+import {
+  Bot, Calendar, CalendarCheck, Clock3, Code2, Cpu, Database, FileText, Inbox, ListChecks,
+  Plug, RefreshCw, ScanText, Search, Send, Sparkles, UserCheck, UserPlus, Webhook, Workflow,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 const ICONS: Record<string, IconType | LucideIcon> = {
@@ -61,7 +64,22 @@ const ICONS: Record<string, IconType | LucideIcon> = {
   "API integrations": Plug,
   "REST APIs": Plug,
   Schedule: Calendar,
-  "Upwork feed": Rss,
+  "Job search": Search,
+  Inbox: Inbox,
+  "AI agent": Bot,
+  Approve: UserCheck,
+  Reply: Send,
+  PDF: FileText,
+  "AI reader": ScanText,
+  Check: ListChecks,
+  Save: Database,
+  Webhook: Webhook,
+  API: Plug,
+  Sync: RefreshCw,
+  Lead: UserPlus,
+  Wait: Clock3,
+  "Follow up": Send,
+  Book: CalendarCheck,
   HTML: Code2,
   CSS: Code2,
 };
